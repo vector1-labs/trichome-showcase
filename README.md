@@ -8,18 +8,20 @@
 
 ## What it finds in a typical store
 
-On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue, 11% medical), Trichome identified $293K a year in profit opportunities. Because the store is synthetic, every line can be graded against the known answer, and the marketing line is overstated, so a fair total is **about $243K a year**, plus $80K of aging stock recovered and $48K of cash released:
+On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue, 11% medical), Trichome identified $231K a year in profit opportunities. Because the store is synthetic, every line can be graded against the known answer, and the marketing line is overstated, so a fair total is **about $182K a year**, plus $80K of aging stock recovered and $48K of cash released:
 
 | Area | Finding | Annual value |
 |---|---|---:|
 | Marketing | Shift the same budget toward SMS and menu listings, away from saturated billboards and events | $115K estimated, $66K true |
 | Inventory | Stockouts on top sellers before the next delivery | $63K |
-| Finance | 280E relief on medical sales since the April 2026 Schedule III order | $61K |
+| Finance | 280E: federal tax at stake if the medical side is set up as a separate, DEA-registered business under IRS Notice 2027-6 | $61K, conditional, not in the total |
 | Operations | Staffing to traffic: fewer paid hours, 82% to 89% of customers served within two minutes | $27K |
 | Marketing | 17 of 21 promotions lost margin once sales that would have happened anyway are counted | $26K |
 | Inventory | Markdowns that clear aging lots before their freshness window closes | $80K recovered |
 | Inventory | Cash in stock that can't sell in 90 days | $48K one-time |
 | Compliance | Sales over Missouri's 3 oz adult-use limit and medical 30-day limit | license risk |
+
+*Updated December 19, 2026. IRS Notice 2027-6, effective December 18, made the medical 280E deduction conditional for stores that sell both medical and adult-use. The $61K line moved out of the total, which was $293K before.*
 
 ## What it covers
 
@@ -29,7 +31,7 @@ On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue
 
 **Operations.** Budtenders needed each hour for a service standard you choose, compared with the schedule you run, plus a 4/20 plan from your own past traffic. A purchase-limit audit in flower-equivalent grams. Store KPIs: GMROI, turns, basket, item price trend.
 
-**Finance.** Federal tax under 280E today, before April 2026 and after full rescheduling, under each expense allocation method, for dual-license stores working with their CPA.
+**Finance.** Federal tax under 280E as one mixed business (the default for a dual-license store under IRS Notice 2027-6), with a separate medical business that qualifies, and after full rescheduling, under each expense allocation method, for stores working with their CPA.
 
 ## How an engagement works
 

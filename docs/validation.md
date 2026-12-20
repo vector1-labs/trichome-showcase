@@ -18,7 +18,11 @@ Estimates that one store's data cannot pin down come with a range and a recommen
 
 State rules (Missouri purchase limits and equivalency, advertising restrictions) and federal tax status are recorded with their sources and the date they were checked, and are confirmed again at the start of each engagement. Tax and compliance outputs are estimates to review with a CPA and compliance team, not advice.
 
-Sources checked November 2026:
-- Missouri DHSS, [Patient and consumer FAQs](https://health.mo.gov/safety/cannabis/faqs-patient.php) and [Online advertising guidance](https://health.mo.gov/safety/cannabis/pdf/advertising-marijuana-product-online-guidance-063025.pdf)
+Sources checked December 19, 2026:
+- Missouri DHSS, [Patient and consumer FAQs](https://health.mo.gov/safety/cannabis/faqs-patient.php)
+- IRS, [Notice 2027-6](https://www.irs.gov/pub/irs-drop/n-27-06.pdf), the transition rules for Section 280E
 - DEA, [Marijuana rescheduling regulatory actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions)
+
+Sources last checked November 2026:
+- Missouri DHSS, [Online advertising guidance](https://health.mo.gov/safety/cannabis/pdf/advertising-marijuana-product-online-guidance-063025.pdf)
 - Federal Register, [document 2026-08176](https://www.federalregister.gov/documents/2026/04/28/2026-08176)
