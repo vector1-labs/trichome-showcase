@@ -1,12 +1,33 @@
-# Trichome: decision intelligence for cannabis dispensaries
+# Trichome: an optimization engine for cannabis operators
 
-**Trichome** is Vector1 Research's analytics engine for licensed cannabis operators. It reads a dispensary's POS sales, seed-to-sale inventory, promotions, marketing spend and staff schedule, and returns a dollar-ranked list of what to change this week.
+**Trichome** is Vector1's optimization engine for licensed cannabis operators. For operators who grow, process and retail, it plans the whole business as one system: what to plant, where each grade of each harvest goes, what to pack, and what fills your own shelves versus wholesale. For the stores, its retail module ranks what to change this week by dollars.
 
-**[Try the live demo](https://vector1.ai/demos/trichome/)** · **[vector1.ai](https://vector1.ai)** · **Pilots: brian@vector1.ai**
+**[Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)** · **[Retail module demo](https://vector1.ai/demos/trichome/)** · **[vector1.ai](https://vector1.ai)** · **Contact: brian@vector1.ai**
 
-> This repository is a public showcase: documentation, sample outputs and a link to the interactive demo on vector1.ai. The engine itself is proprietary and available only through a Vector1 engagement.
+> This repository is a public showcase: documentation, sample outputs and links to the interactive demos on vector1.ai. The engine itself is proprietary.
 
-## What it finds in a typical store
+## The vertical plan: grow, process and retail as one decision
+
+Most vertically integrated operators plan each stage by habit: plant every strain about evenly, put tops in jars, smalls in pre-rolls and trim in the lab. Trichome solves all of it together, week by week, inside the limits the operator actually has: flowering canopy, flower and cure time, lab throughput, packaging hours, shelf share for the house brand and demand in each store.
+
+On a fictional Missouri operator with 4 stores and 11,000 square feet of flowering canopy, over 40 weeks:
+
+| Plan | Contribution | Gain |
+|---|---:|---:|
+| Rule of thumb: even planting, usual use of each grade | $5.72M | |
+| Even planting, plan chooses each grade's use | $7.20M | +26% |
+| Plan chooses planting and each grade's use | $7.68M | +34% |
+
+What changes:
+
+- **Planting.** Canopy goes to three of the six strains. The strain that yields less, grades worse and costs more than its peers gets none.
+- **Grade allocation.** 64% of smalls go to the extraction lab, against none under the rule of thumb, because oil products earn more per gram than another pre-roll.
+- **Limits.** Canopy and the lab are full every week. One percent more canopy is worth $896 a week and one percent more lab throughput $145. Packaging labor has slack, so another shift is worth nothing.
+- **Channels.** For each product family, how much fills the operator's own shelves and how much goes to contract and spot wholesale.
+
+**How much to trust the 34%.** The operator is fictional and describes no company. Its store sales, category mix, shelf prices, canopy and yield range follow published Missouri and survey figures. Most of its costs, capacities and wholesale prices are assumptions: of 22 inputs, 5 are published figures, 2 are arithmetic on published figures and 15 are assumed. Across the range of published bulk flower prices ($0.75 to $3.73 a gram) the gain runs from 41% to 32%, and across every combination in the demo from 25% to 43%. The ranking of the three plans does not change. The size of the gap depends on numbers only an operator has, and [the demo](https://vector1.ai/demos/trichome-vertical/) lists every input with its source.
+
+## The retail module: what it finds in one store
 
 On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue, 11% medical), Trichome identified $231K a year in profit opportunities. Because the store is synthetic, every line can be graded against the known answer, and the marketing line is overstated, so a fair total is **about $182K a year**, plus $80K of aging stock recovered and $48K of cash released:
 
@@ -23,7 +44,7 @@ On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue
 
 *Updated December 19, 2026. IRS Notice 2027-6, effective December 18, made the medical 280E deduction conditional for stores that sell both medical and adult-use. The $61K line moved out of the total, which was $293K before.*
 
-## What it covers
+### What the retail module covers
 
 **Inventory.** A forecast for every product that accounts for weekdays, cannabis holidays and the promo calendar. A weekly reorder list that never buys more than will sell while fresh. A markdown list for lots that will age out at full price, and the cash tied up in slow stock.
 
@@ -33,12 +54,12 @@ On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue
 
 **Finance.** Federal tax under 280E as one mixed business (the default for a dual-license store under IRS Notice 2027-6), with a separate medical business that qualifies, and after full rescheduling, under each expense allocation method, for stores working with their CPA.
 
-## How an engagement works
+## Running it on a real operator
 
-1. A 30-minute call about your systems, licenses and the problem that costs you most.
-2. A pilot agreement, then 12 to 24 months of exports (POS, seed-to-sale, promotions, marketing, schedule).
-3. In two to three weeks: the sized opportunity report, reorder and markdown lists, a staffing grid and a 280E memo.
-4. Optional weekly refresh as a managed service, single store or multi-location.
+1. A short call about your facilities, licenses and the decision that costs you most.
+2. A pilot agreement. Nothing leaves your control before it is signed.
+3. For the vertical plan, one input workbook: facility, strains, products, shelf share and demand. For the retail module, 12 to 24 months of exports (POS, seed-to-sale, promotions, marketing, schedule).
+4. In two to three weeks: the plan, its comparison with how you run today and the value of each limit; and for the stores, the sized opportunity report with reorder, markdown and staffing lists.
 
 Your data stays private and is deleted at the end of the engagement.
 
@@ -46,10 +67,11 @@ Your data stays private and is deleted at the end of the engagement.
 
 - [How results are validated](docs/validation.md)
 - [What data we need](docs/data-we-need.md)
-- [Live demo on vector1.ai](https://vector1.ai/demos/trichome/)
+- [Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)
+- [Retail module demo](https://vector1.ai/demos/trichome/)
 
 ## About
 
-Vector1 Research is an applied machine learning, causal inference and economics lab in Kansas City. Contact brian@vector1.ai.
+Vector1 is a research, applied science and machine learning lab in Kansas City. Contact brian@vector1.ai.
 
-Demo data is synthetic. Outputs are estimates for decision support, not legal, tax or compliance advice. © 2026 Vector1 Research. All rights reserved.
+Demo data is synthetic or fictional. Outputs are estimates for decision support, not legal, tax or compliance advice. © 2026 Vector1. All rights reserved.

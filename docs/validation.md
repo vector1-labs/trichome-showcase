@@ -4,7 +4,19 @@ Every Trichome result is checked before an operator sees it. The engine is propr
 
 ## Graded against a known truth
 
-Trichome ships with a synthetic dispensary generator that builds a full two-year store (sales, loyalty customers, promotions, marketing spend, lots and a staff schedule) whose true answers are known: how much each channel really adds, how customers respond to discounts, which baskets break the purchase limit. Each model is scored against those answers, and the results are published as they are, including where a model is off. In the public demo, the channel estimates sit next to the true values, and the overstated marketing line is reported at its true value.
+The retail module ships with a synthetic dispensary generator that builds a full two-year store (sales, loyalty customers, promotions, marketing spend, lots and a staff schedule) whose true answers are known: how much each channel really adds, how customers respond to discounts, which baskets break the purchase limit. Each model is scored against those answers, and the results are published as they are, including where a model is off. In the public demo, the channel estimates sit next to the true values, and the overstated marketing line is reported at its true value.
+
+## The vertical plan is checked against planted answers
+
+The fictional operator used for the vertical plan has two answers planted in it: one strain that is worse than its peers on yield, grade and cost, and a lab sized below what the oil products could use. The plan has to grow none of the first and run the second full, and it does. Further checks run on every change to the engine:
+
+- every gram harvested is used, extracted, sold, lost to shrink or still on hand;
+- no limit is exceeded in any week;
+- the reported value of one more unit of a limit matches a second solve with that unit added;
+- a small case worked by hand gives the same answer;
+- the optimized planting still beats even planting when yields or demand come in 15% high or low.
+
+The operator's inputs are listed with their basis: published figure, arithmetic on published figures, or assumption. Results are reported as a range across the least certain inputs, not as one number.
 
 ## Backtested on history
 
