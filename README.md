@@ -1,6 +1,6 @@
 # Trichome: an optimization engine for cannabis operators
 
-**Trichome** is Vector1's optimization engine for licensed cannabis operators. For operators who grow, process and retail, it plans the whole business as one system: what to plant, where each grade of each harvest goes, what to pack, and what fills your own shelves versus wholesale. For the stores, its retail module ranks what to change this week by dollars.
+**Trichome** is Vector1's optimization engine for licensed cannabis operators. For operators who grow, process and retail, it plans the whole business as one system: which strain goes in each room each week, where each grade of each harvest goes, what to pack, and what fills your own shelves versus wholesale. For the stores, its retail module ranks what to change this week by dollars.
 
 **[Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)** · **[Retail module demo](https://vector1.ai/demos/trichome/)** · **[vector1.ai](https://vector1.ai)** · **Contact: brian@vector1.ai**
 
@@ -8,24 +8,25 @@
 
 ## The vertical plan: grow, process and retail as one decision
 
-Most vertically integrated operators plan each stage by habit: plant every strain about evenly, put tops in jars, smalls in pre-rolls and trim in the lab. Trichome solves all of it together, week by week, inside the limits the operator actually has: flowering canopy, flower and cure time, lab throughput, packaging hours, shelf share for the house brand and demand in each store.
+Most vertically integrated operators plan each stage by habit: rotate every strain through the rooms about evenly, put tops in jars, smalls in pre-rolls and trim in the lab. Trichome solves all of it together, week by week, inside the limits the operator actually has: flowering canopy, flower and cure time, lab throughput, packaging hours, shelf share for the house brand and demand in each store.
 
 On a fictional Missouri operator with 4 stores and 11,000 square feet of flowering canopy, over 40 weeks:
 
 | Plan | Contribution | Gain |
 |---|---:|---:|
-| Rule of thumb: even planting, usual use of each grade | $5.72M | |
-| Even planting, plan chooses each grade's use | $7.20M | +26% |
-| Plan chooses planting and each grade's use | $7.68M | +34% |
+| Rule of thumb: even rotation of strains, usual use of each grade | $5.69M | |
+| Even rotation, plan chooses each grade's use | $7.15M | +26% |
+| Plan chooses the room schedule and each grade's use | $7.65M | +34% |
 
 What changes:
 
-- **Planting.** Canopy goes to three of the six strains. The strain that yields less, grades worse and costs more than its peers gets none.
+- **A room schedule.** Every weekly room gets one strain, so the plan is a schedule a grow can follow. Whole rooms cost $31K over the 40 weeks against planting any fraction of a room, 0.4% of contribution.
+- **Planting.** The rooms go to three of the six strains. The strain that yields less, grades worse and costs more than its peers gets none.
 - **Grade allocation.** 64% of smalls go to the extraction lab, against none under the rule of thumb, because oil products earn more per gram than another pre-roll.
-- **Limits.** Canopy and the lab are full every week. One percent more canopy is worth $896 a week and one percent more lab throughput $145. Packaging labor has slack, so another shift is worth nothing.
+- **Limits.** Canopy and the lab are full every week. Rooms one percent larger are worth $893 a week and one percent more lab throughput $133. Packaging labor has slack, so another shift is worth nothing.
 - **Channels.** For each product family, how much fills the operator's own shelves and how much goes to contract and spot wholesale.
 
-**How much to trust the 34%.** The operator is fictional and describes no company. Its store sales, category mix, shelf prices, canopy and yield range follow published Missouri and survey figures. Most of its costs, capacities and wholesale prices are assumptions: of 22 inputs, 5 are published figures, 2 are arithmetic on published figures and 15 are assumed. Across the range of published bulk flower prices ($0.75 to $3.73 a gram) the gain runs from 41% to 32%, and across every combination in the demo from 25% to 43%. The ranking of the three plans does not change. The size of the gap depends on numbers only an operator has, and [the demo](https://vector1.ai/demos/trichome-vertical/) lists every input with its source.
+**How much to trust the 34%.** The operator is fictional and describes no company. Its store sales, category mix, shelf prices, canopy and yield range follow published Missouri and survey figures. Most of its costs, capacities and wholesale prices are assumptions: of 22 inputs, 5 are published figures, 2 are arithmetic on published figures and 15 are assumed. Across the range of published bulk flower prices ($0.75 to $3.73 a gram) the gain runs from 40% to 32%, and across every combination in the demo from 24% to 43%. The ranking of the three plans does not change. The size of the gap depends on numbers only an operator has, and [the demo](https://vector1.ai/demos/trichome-vertical/) lists every input with its source.
 
 ## The retail module: what it finds in one store
 
