@@ -26,6 +26,22 @@ What changes:
 - **Limits.** Canopy and the lab are full every week. Rooms one percent larger are worth $893 a week and one percent more lab throughput $133. Packaging labor has slack, so another shift is worth nothing.
 - **Channels.** For each product family, how much fills the operator's own shelves and how much goes to contract and spot wholesale.
 
+### Tested in simulated years
+
+A plan scored by its own model proves little. So Trichome is also run through a simulated operator it cannot see into: each week it gets what an operator would know, decides, and then lives with what happens. Yields differ from the sheet and vary from run to run, some harvests fail testing, customers do not follow the forecast, shelf prices fall 8.1% over the year and bulk prices dip when the state harvest peaks. The simulation keeps the books, and every policy re-plans each week.
+
+Thirty simulated years, each policy facing the same yields, customers and prices:
+
+| Policy | Realized contribution, average year | Gain | Range across years | Years ahead |
+|---|---:|---:|---:|---:|
+| Rule of thumb | $5.38M | | | |
+| Even rotation, plan chooses each grade's use | $7.07M | +31.6% | +26.8% to +36.2% | 30 of 30 |
+| Plan chooses rooms and grades | $7.70M | +43.4% | +31.3% to +54.0% | 30 of 30 |
+
+The plan earned $1.71M to $2.72M more than the rule of thumb in a year. Grade allocation is the larger and steadier part. Choosing the rooms added 9.0% on top and was ahead of plain rotation in all 30 years, by as little as 0.6%.
+
+The fall in prices and the seasons of supply and demand come from state open data. How much yields swing, how often tests fail and how big event weeks are remain assumptions. These are simulated operators, not a real one.
+
 **How much to trust the 34%.** The operator is fictional and describes no company. Its store sales, category mix, shelf prices, canopy and yield range follow published Missouri and survey figures. Most of its costs, capacities and wholesale prices are assumptions: of 22 inputs, 5 are published figures, 2 are arithmetic on published figures and 15 are assumed. Across the range of published bulk flower prices ($0.75 to $3.73 a gram) the gain runs from 40% to 32%, and across every combination in the demo from 24% to 43%. The ranking of the three plans does not change. The size of the gap depends on numbers only an operator has, and [the demo](https://vector1.ai/demos/trichome-vertical/) lists every input with its source.
 
 ## The retail module: what it finds in one store
