@@ -40,6 +40,16 @@ Thirty simulated years, each policy facing the same yields, customers and prices
 
 The plan earned $1.71M to $2.72M more than the rule of thumb in a year. Grade allocation is the larger and steadier part. Choosing the rooms added 9.0% on top and was ahead of plain rotation in all 30 years, by as little as 0.6%.
 
+One operator is one result, so the same test was run on three fictional operators that share stores, prices, strains and costs and differ in how much canopy and lab stand behind each store:
+
+| Operator | Stores | Canopy, sq ft | Rule of thumb, average year | Plan, average year | Gain | Range across years | Years ahead |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Grower with one store | 1 | 5,000 | $1.77M | $2.39M | +35.5% | +19.7% to +46.2% | 30 of 30 |
+| Mid-size operator | 4 | 11,000 | $5.38M | $7.70M | +43.4% | +31.3% to +54.0% | 30 of 30 |
+| Retail chain with one grow | 10 | 22,000 | $12.13M | $17.64M | +45.6% | +31.5% to +58.6% | 30 of 30 |
+
+The plan was ahead in all 90 simulated years. The gain is smallest for the small grower, whose lab is too small for grade allocation to matter as much.
+
 The fall in prices and the seasons of supply and demand come from state open data. How much yields swing, how often tests fail and how big event weeks are remain assumptions. These are simulated operators, not a real one.
 
 **How much to trust the 34%.** The operator is fictional and describes no company. Its store sales, category mix, shelf prices, canopy and yield range follow published Missouri and survey figures. Most of its costs, capacities and wholesale prices are assumptions: of 22 inputs, 5 are published figures, 2 are arithmetic on published figures and 15 are assumed. Across the range of published bulk flower prices ($0.75 to $3.73 a gram) the gain runs from 40% to 32%, and across every combination in the demo from 24% to 43%. The ranking of the three plans does not change. The size of the gap depends on numbers only an operator has, and [the demo](https://vector1.ai/demos/trichome-vertical/) lists every input with its source.
