@@ -28,25 +28,25 @@ What changes:
 
 ### Tested in simulated years
 
-A plan scored by its own model proves little. So Trichome is also run through a simulated operator it cannot see into: each week it gets what an operator would know, decides, and then lives with what happens. Yields differ from the sheet and vary from run to run, some harvests fail testing, customers do not follow the forecast, shelf prices fall 8.1% over the year and bulk prices dip when the state harvest peaks. The simulation keeps the books, and every policy re-plans each week.
+A plan scored by its own model proves little. So Trichome is also run through a simulated operator it cannot see into: each week it gets what an operator would know, decides, and then lives with what happens. Yields differ from the sheet and vary from run to run, some harvests fail testing, customers do not follow the forecast, shelf prices fall about 8% a year, more in some years and less in others, and bulk prices dip when the state harvest peaks. The simulation keeps the books, and every policy re-plans each week.
 
 Thirty simulated years, each policy facing the same yields, customers and prices:
 
 | Policy | Realized contribution, average year | Gain | Range across years | Years ahead |
 |---|---:|---:|---:|---:|
 | Rule of thumb | $5.38M | | | |
-| Even rotation, plan chooses each grade's use | $7.07M | +31.6% | +26.8% to +36.2% | 30 of 30 |
-| Plan chooses rooms and grades | $7.70M | +43.4% | +31.3% to +54.0% | 30 of 30 |
+| Even rotation, plan chooses each grade's use | $7.07M | +31.5% | +26.8% to +35.8% | 30 of 30 |
+| Plan chooses rooms and grades | $7.70M | +43.2% | +31.7% to +52.4% | 30 of 30 |
 
-The plan earned $1.71M to $2.72M more than the rule of thumb in a year. Grade allocation is the larger and steadier part. Choosing the rooms added 9.0% on top and was ahead of plain rotation in all 30 years, by as little as 0.6%.
+The plan earned $1.74M to $2.84M more than the rule of thumb in a year. Grade allocation is the larger and steadier part. Choosing the rooms added 8.9% on top and was ahead of plain rotation in all 30 years, by as little as 1.1%.
 
 One operator is one result, so the same test was run on three fictional operators that share stores, prices, strains and costs and differ in how much canopy and lab stand behind each store:
 
 | Operator | Stores | Canopy, sq ft | Rule of thumb, average year | Plan, average year | Gain | Range across years | Years ahead |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Grower with one store | 1 | 5,000 | $1.77M | $2.39M | +35.5% | +19.7% to +46.2% | 30 of 30 |
-| Mid-size operator | 4 | 11,000 | $5.38M | $7.70M | +43.4% | +31.3% to +54.0% | 30 of 30 |
-| Retail chain with one grow | 10 | 22,000 | $12.13M | $17.64M | +45.6% | +31.5% to +58.6% | 30 of 30 |
+| Grower with one store | 1 | 5,000 | $1.77M | $2.38M | +34.5% | +17.8% to +44.9% | 30 of 30 |
+| Mid-size operator | 4 | 11,000 | $5.38M | $7.70M | +43.2% | +31.7% to +52.4% | 30 of 30 |
+| Retail chain with one grow | 10 | 22,000 | $12.14M | $17.72M | +46.2% | +32.0% to +59.2% | 30 of 30 |
 
 The plan was ahead in all 90 simulated years. The gain is smallest for the small grower, whose lab is too small for grade allocation to matter as much.
 
