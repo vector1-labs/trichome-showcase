@@ -2,7 +2,7 @@
 
 **Trichome** is Vector1's optimization engine for licensed cannabis operators. For operators who grow, process and retail, it plans the whole business as one system: which strain goes in each room each week, where each grade of each harvest goes, what to pack, and what fills your own shelves versus wholesale. For the stores, its retail module ranks what to change this week by dollars.
 
-**[Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)** · **[Retail module demo](https://vector1.ai/demos/trichome/)** · **[vector1.ai](https://vector1.ai)** · **Contact: brian@vector1.ai**
+**[Agents demo](https://vector1.ai/demos/trichome-agents/)** · **[Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)** · **[Retail module demo](https://vector1.ai/demos/trichome/)** · **[vector1.ai](https://vector1.ai)** · **Contact: brian@vector1.ai**
 
 > This repository is a public showcase: documentation, sample outputs and links to the interactive demos on vector1.ai. The engine itself is proprietary.
 
@@ -40,15 +40,32 @@ Thirty simulated years, each policy facing the same yields, customers and prices
 
 The plan earned $1.74M to $2.84M more than the rule of thumb in a year. Grade allocation is the larger and steadier part. Choosing the rooms added 8.9% on top and was ahead of plain rotation in all 30 years, by as little as 1.1%.
 
-One operator is one result, so the same test was run on three fictional operators that share stores, prices, strains and costs and differ in how much canopy and lab stand behind each store:
+One operator is one result, so the same test was run on five fictional operators. Three differ in how much canopy and lab stand behind each store. Two live on wholesale: a cultivator with no stores and no lab, and a wholesale-led brand house whose outside accounts have demand of their own.
 
-| Operator | Stores | Canopy, sq ft | Rule of thumb, average year | Plan, average year | Gain | Range across years | Years ahead |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Grower with one store | 1 | 5,000 | $1.77M | $2.38M | +34.5% | +17.8% to +44.9% | 30 of 30 |
-| Mid-size operator | 4 | 11,000 | $5.38M | $7.70M | +43.2% | +31.7% to +52.4% | 30 of 30 |
-| Retail chain with one grow | 10 | 22,000 | $12.14M | $17.72M | +46.2% | +32.0% to +59.2% | 30 of 30 |
+The rule of thumb is a weak opponent for anyone who already plans the grow, so there is a harder one. The **fixed plan** chooses the strain mix once from the operator's own sheet, keeps it all year, and still lets the plan allocate grades each week.
 
-The plan was ahead in all 90 simulated years. The gain is smallest for the small grower, whose lab is too small for grade allocation to matter as much.
+| Operator | Stores | Canopy, sq ft | Rule of thumb | Fixed plan | Agents | Plan re-chosen weekly | Weekly plan over rule of thumb | Agents over fixed plan | Approvals a year |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Grower with one store | 1 | 5,000 | $1.77M | $2.27M | $2.38M | $2.38M | +34.5% | +4.8% | 1.7 |
+| Mid-size operator | 4 | 11,000 | $5.38M | $7.44M | $7.66M | $7.70M | +43.2% | +3.1% | 1.4 |
+| Retail chain with one grow | 10 | 22,000 | $12.14M | $17.14M | $17.60M | $17.72M | +46.2% | +2.7% | 1.4 |
+| Cultivator with no stores | 0 | 15,000 | $3.76M | $4.23M | $4.38M | $4.46M | +18.6% | +3.9% | 1.1 |
+| Wholesale-led brand house | 6 | 30,000 | $13.13M | $20.52M | $21.06M | $21.34M | +62.9% | +2.7% | 1.4 |
+
+Figures are average realized contribution over 30 simulated years. Against the rule of thumb the weekly plan was ahead in 150 of 150 simulated years. Against the fixed plan it was ahead in 132 of 150, by +3.4% to +5.7% on average, and behind by as much as 10% in a single year. For an operator who already picks strains well and allocates grades with a plan, that is the honest size of what re-planning adds. The cultivator gains least: with no lab there is little to decide about grades.
+
+### Agents: a standing plan, kept current, with a person approving changes
+
+A plan that re-chooses the rooms every week is not how a grow runs. A room plan is something a head grower agrees to and then follows. Trichome's agents turn the optimizer into that kind of tool.
+
+- **They watch** harvests, demand at the stores and from outside accounts, prices, failed tests and orders at risk, and speak up when something has moved and stayed moved.
+- **Routine work runs by itself.** Where each grade goes, what the lab runs, and what gets packed and sold are re-planned every week.
+- **Room changes go to a person.** The optimizer prices the change in dollars. Small or unprofitable changes are dropped, and the rest wait for a yes.
+- **Everything is on the record,** in a log that shows if an entry was altered.
+
+Across the same 150 simulated years the agents were ahead of the fixed plan in 112, by +2.7% to +4.8% on average, asking a person about 1.1 to 1.7 times a year. The [agents demo](https://vector1.ai/demos/trichome-agents/) replays one simulated year week by week.
+
+The agents read an operator's data through a mapping from its own tables onto a small shared vocabulary, so the operator keeps its systems and its data model. In the simulation the person approves every proposal that reaches them; a real approver will not.
 
 The fall in prices and the seasons of supply and demand come from state open data. How much yields swing, how often tests fail and how big event weeks are remain assumptions. These are simulated operators, not a real one.
 
@@ -84,16 +101,17 @@ On a two-year synthetic Missouri-style dispensary (about $7.8M a year in revenue
 ## Running it on a real operator
 
 1. A short call about your facilities, licenses and the decision that costs you most.
-2. A pilot agreement. Nothing leaves your control before it is signed.
-3. For the vertical plan, one input workbook: facility, strains, products, shelf share and demand. For the retail module, 12 to 24 months of exports (POS, seed-to-sale, promotions, marketing, schedule).
-4. In two to three weeks: the plan, its comparison with how you run today and the value of each limit; and for the stores, the sized opportunity report with reorder, markdown and staffing lists.
+2. An agreement. Nothing leaves your control before it is signed.
+3. For the vertical plan and the agents: one planning workbook, a mapping from your own tables, and a weekly export of those tables. For the retail module: 12 to 24 months of exports (POS, seed-to-sale, promotions, marketing, schedule).
+4. Each week: a brief with what to plant, where each grade goes, what to pack and sell, and any room change waiting for your answer. Over the proof: a scorecard of what was recommended against what was done.
 
-Your data stays private and is deleted at the end of the engagement.
+Your data stays in your systems. The engine runs as a sealed, licensed build.
 
 ## Documentation
 
 - [How results are validated](docs/validation.md)
 - [What data we need](docs/data-we-need.md)
+- [Agents demo](https://vector1.ai/demos/trichome-agents/)
 - [Vertical plan demo](https://vector1.ai/demos/trichome-vertical/)
 - [Retail module demo](https://vector1.ai/demos/trichome/)
 
